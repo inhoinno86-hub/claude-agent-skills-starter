@@ -1,0 +1,1 @@
+Use the bug-report skill on this: "the app crashes when I reopen it right after closing my account. happened twice. I'm on the latest version I think. no error message, it just dies on the home screen."

@@ -1,0 +1,24 @@
+diff --git a/src/session.py b/src/session.py
+--- a/src/session.py
++++ b/src/session.py
+@@ -18,7 +18,10 @@ def load_session(token):
+     row = db.get_session(token)
+     if row is None:
+         return None
+-    return Session(user_id=row.user_id, expires_at=row.expires_at)
++    session = Session(user_id=row.user_id, expires_at=row.expires_at)
++    if session.is_expired(now()):
++        db.delete_session(token)
++        return None
++    return session
+
+diff --git a/tests/test_session.py b/tests/test_session.py
+--- a/tests/test_session.py
++++ b/tests/test_session.py
+@@ -40,3 +40,9 @@ def test_unknown_token_returns_none():
+     assert load_session("nope") is None
++
++def test_expired_session_is_rejected_and_deleted():
++    token = make_session(expires_at=past())
++    assert load_session(token) is None
++    assert db.get_session(token) is None
