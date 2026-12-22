@@ -13,6 +13,14 @@ Claude Code(그리고 `SKILL.md`를 읽는 다른 에이전트)용 무료 스킬
 
 ## Install
 
+With Node.js 22.20 or later:
+
+```
+npx skills add inhoinno86-hub/claude-agent-skills-starter
+```
+
+Or install manually:
+
 1. Download and unzip this repository (or clone it).
 2. Preview what will be copied: `./install.sh --dry-run`
 3. Install: `./install.sh` — copies `SKILLS/*` into `~/.claude/skills`. Existing differing files are backed up as `<file>.bak`; re-running is safe (identical files are skipped).
@@ -61,9 +69,9 @@ These two skills are free. The full **AI Agent Ops Kit** adds the six skills for
 | `repo-audit` | Dependencies, secret patterns, dead code check |
 | `handoff` | Brief for handing a task to another agent |
 
-[![AI Agent Ops Kit](https://img.shields.io/badge/Gumroad-AI%20Agent%20Ops%20Kit%20%2419-ff90e8)](https://inhovation.gumroad.com/l/ai-agent-ops-kit)
+[![AI Agent Ops Kit](https://img.shields.io/badge/Gumroad-AI%20Agent%20Ops%20Kit%20%2419-ff90e8)](https://inhovation.gumroad.com/l/ai-agent-ops-kit?utm_source=github&utm_medium=readme&utm_campaign=starter-to-ops-kit)
 
-- AI Agent Ops Kit (6 skills) — **$19**: https://inhovation.gumroad.com/l/ai-agent-ops-kit
+- AI Agent Ops Kit (6 skills) — **$19**: https://inhovation.gumroad.com/l/ai-agent-ops-kit?utm_source=github&utm_medium=readme&utm_campaign=starter-to-ops-kit
 - Free sample — the full `handoff` skill, no feature limits: https://inhovation.gumroad.com/l/handoff-skill-free
 
 By Inho Kim.
